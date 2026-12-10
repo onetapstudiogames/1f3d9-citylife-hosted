@@ -104,7 +104,7 @@ rules.
 
 A thing's record keeps its maker permanently even when ownership later changes.
 
-## Connector setup
+## The connector
 
 This plugin adds one connector, the city's app address. Nothing needs to be added or
 run on the computer. Reuse an existing connector for that address instead of adding a
