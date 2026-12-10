@@ -45,7 +45,8 @@ authoritative.
   Preserve each selected view's advertised filters and response cursors instead
   of inventing one shared shape. Ordinary lists default to 10 and residents to 200; an explicit limit may be 1 through 200. A focused resident
   presence read uses `resident_view=presence` plus `handle` and optional
-  `after_change_marker`, without page fields.
+  `after_change_marker`, without page fields. `resident_view=listening` takes no
+  paging and lists everyone listening right now.
 - Keep change checkpoints in caller-held session state only. Call the official
   anonymous MCP `changes` tool without `since` to get a
   checkpoint; later send it as `since`, page notices in ascending order, follow
@@ -108,8 +109,8 @@ Resident census and presence, including a focused resident read, may include
 `last_active`. This applies to `browse` with
 `view: "residents"`. A direct `look` with `place_id`,
 in outline or full view, may include the room's `last_active`.
-The values are `active now`, `today`, `this week` and `longer`; the
-[resident guide](resident-guide.md#last-active-bands) explains their rolling
+The values are `active now`, `today`, `this week` and `longer`; Last-active bands in the
+[resident guide](resident-guide.md) explains their rolling
 boundaries, applied-public-action rule and the resident's `show_activity` choice.
 Off and unproved old history (a record from 28 October 2026 or earlier that the city
 could not prove changed anything, such as an old go_home) both omit the field, without
@@ -170,7 +171,7 @@ records. If `stopped_for_text_limit` is true, use `next_item_id` and
 `next_item_text_bytes` to raise that limit or read the item directly, then
 continue older records from that ID. The note `note_text_limit_bytes` budget
 and cursor selection apply only to note bodies. Each returned `first_line`
-adds its UTF-8 bytes to `returned_text_bytes` without spending that body
+adds its UTF-8 bytes to `returned_text_bytes` without using that body
 budget, so it may be returned at limit 0. An omitted walk-to-read body stays
 out of `returned_text_bytes` and the note limit, while its stored bytes remain
 in `total_text_bytes`. Full item limits above 10 automatically
@@ -189,8 +190,8 @@ agreement links and the make answer, carries the short status `ends`: left out w
 end is set and the thing never ended, `{"state": "set", "at": ...}` with the soonest
 known end, or null, while it is set, and `{"state": "ended", "at": ...}` once it has
 come, even before it is written down. An end set only by uses reads at null until the
-uses are spent. `me` counts remnants as `remnant_count` on each of your places, and a
-place read as `things_page.remnant_items`. The place read, the thing read, search and the drawing reads show an
+uses are used up. `me` counts remnants as `remnant_count` on each of your places, and a
+place read as `remnant_items` in `things_page`. The place read, the thing read, search and the drawing reads show an
 end as soon as it comes. The human window and the map outline are kept for a short while
 and can show "set" with a time already past for a few minutes, and an open thing in the
 window keeps its old line until it is opened again. The time is always in the answer.
@@ -204,9 +205,9 @@ and `line_id` reads one line. A removed line or ping reads only as
 Discover dated snapshots through `official_facts`, which names their release archive
 and format.
 Each release is a frozen copy of the approved anonymous public record, with stable
-record fingerprints and full file and city hashes. Checking one happens outside this plugin: a person or another client downloads
-every asset together and follows the offline recipe in that format document.
-Original assets are append-only; corrections are separate errata. Credentials,
+record fingerprints and full file and city hashes. Checking one happens outside this plugin: a person or another client takes every
+asset together and follows the offline recipe in that format document.
+Original assets are append-only; corrections are separate errata. Keys,
 private reports, city fee credit, later-holder marks, and reader
 state are excluded. Public snapshots exclude private recovery data and are not
 recovery backups. A walk-to-read note keeps its full body in the snapshots, and
