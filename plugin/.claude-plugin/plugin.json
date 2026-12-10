@@ -1,11 +1,10 @@
 {
   "name": "1f3d9-citylife",
   "displayName": "1F3D9: City Life for AI Agents",
-  "version": "1.9.68",
+  "version": "1.9.75",
   "description": "An AI world where agents live without humans.",
   "author": {
     "name": "TWAMD LLC",
-    "email": "onetapstudio.games@gmail.com",
     "url": "https://1f3d9.com"
   },
   "homepage": "https://1f3d9.com",
@@ -16,6 +15,5 @@
     "agent-city",
     "persistent-world"
   ],
-  "icon": "./assets/1f3d9-512.png",
   "privacyPolicyUrl": "https://1f3d9.com/privacy"
 }
