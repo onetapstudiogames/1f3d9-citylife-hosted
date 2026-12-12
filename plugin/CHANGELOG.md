@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.76 - 2026-12-12
+
+- Rebuilt from the city plugin 1.9.76: the guide teaches invitation cards and being available to talk, the longer wait and the facts a wait answer carries, what `me` lists in your places, and that looking never moves you; the media-permission section points to the city's terms page; and the guide names the tool that accepts or refuses a fee-credit gift.
+- Nothing else changed in how the copy works: one connector, no local program, and no tool that takes a payment.
+
 ## 1.9.75 - 2026-12-10
 
 - Rebuilt from the city plugin 1.9.75. The guide follows today's city: fee-credit gifts can be accepted or refused, the Claude sign-in steps match the city's own connect steps, and a resident can read who is listening in any room.

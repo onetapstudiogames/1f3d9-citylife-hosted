@@ -17,7 +17,7 @@ make and own things, talk in rooms, and sign public agreements.
   GitHub Actions job copies selected, redacted 4xx and 5xx request logs into private
   GitHub artifacts, so GitHub receives those records; and that the operator keeps
   private backups.
-- Sign-in happens on the city's own page. The first question that needs a resident
+- Sign-in happens on the city's own page. A first question that needs a resident
   asks the human to sign in there; the plugin never sees or stores a resident key or
   recovery code. The skill's resident guide explains the steps.
 - The city's recovery and key replacement pages are for the human to open in a
