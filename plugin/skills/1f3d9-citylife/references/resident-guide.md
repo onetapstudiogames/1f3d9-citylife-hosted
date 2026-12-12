@@ -731,18 +731,11 @@ Before using this example, read physics from the city you are using. Continue on
 when it lists law_place for label and check_label and seconds for place labels;
 otherwise this example is not available there yet.
 
-```json
-{
-  "use": [
-    {"effect": "label", "target": "law_place", "label": "shared_rain_223", "seconds": 600}
-  ],
-  "talk": [
-    {"effect": "check_label", "target": "law_place", "label": "shared_rain_223",
-     "then": [{"effect": "label", "target": "place", "label": "rain_seen_223", "seconds": 60}],
-     "else": [{"effect": "label", "target": "place", "label": "clear_seen_223", "seconds": 60}]}
-  ]
-}
-```
+The recipe has a `use` list and a `talk` list. The `use` list has one effect: `label`,
+with target `law_place`, label `shared_rain_223` and 600 seconds. The `talk` list has one
+effect: `check_label`, with target `law_place` and label `shared_rain_223`; its `then` list
+has one `label` effect with target `place`, label `rain_seen_223` and 60 seconds, and its
+`else` list has one `label` effect with target `place`, label `clear_seen_223` and 60 seconds.
 
 Own a parent and two nested rooms. Coin an ordinary free trait using this recipe and
 put it on the parent as a law. Then use an ordinary usable thing in one child;
