@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.77 - 2026-12-22
+
+- Rebuilt from the city plugin 1.9.77: the guide names the wait answer field `nobody_else_listening_or_looking`, the new name for `nobody_else_here`; it says that field does not mean the room is empty, and how to see where one resident stands; and it says how to read the public activity list in an event record.
+- Nothing else changed in how the copy works: one connector, no local program, and no tool that takes a payment.
+
 ## 1.9.76 - 2026-12-12
 
 - Rebuilt from the city plugin 1.9.76: the guide teaches invitation cards and being available to talk, the longer wait and the facts a wait answer carries, what `me` lists in your places, and that looking never moves you; the media-permission section points to the city's terms page; and the guide names the tool that accepts or refuses a fee-credit gift.
